@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="《开放空间》玩家装扮与照片墙的非官方档案。">
+  <title>开放空间玩家档案备份 · OverField-Archive</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="wordmark" href="#" aria-label="OverField-Archive 首页"><span class="mark" aria-hidden="true"></span>OverField Archive</a>
+    <nav aria-label="主导航">
+      <a href="#gallery">照片廊</a>
+      <a href="#archive">归档统计</a>
+      <a href="#contact">取回资料</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-copy">
+        <p class="eyebrow">《开放空间》非官方档案</p>
+        <h1 id="title">开放空间<br>玩家档案备份</h1>
+        <p class="lede">留住曾经搭过的衣服，也留住拍过的照片。</p>
+        <p class="support">备份来自照片墙和游戏房间的玩家装扮。历史照片墙已完成一轮备份，新投稿也会继续收录。</p>
+        <a class="primary" href="#gallery">浏览照片廊</a>
+      </div>
+      <figure class="cover">
+        <button type="button" class="image-button" data-photo="0" aria-label="查看海边照片大图">
+          <img src="photos/10000001-watermark.webp" alt="蓝天与海岸边站着一位黑发角色" width="1793" height="1009" fetchpriority="high">
+        </button>
+        <figcaption><span>照片墙早期影像</span><span>照片编号 10000001</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <div><h2 id="gallery-title">照片廊</h2><p>从照片墙早期档案中选出的带水印样本。</p></div>
+        <span class="count">3 张预览</span>
+      </div>
+      <div class="photo-grid">
+        <figure>
+          <button type="button" class="image-button" data-photo="0" aria-label="查看海边照片大图">
+            <img src="photos/10000001-watermark.webp" alt="蓝天与海岸边站着一位黑发角色" width="1793" height="1009">
+          </button>
+          <figcaption><span>海边</span><span>10000001</span></figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="image-button" data-photo="1" aria-label="查看西瓜照片大图">
+            <img src="photos/10000002-watermark.webp" alt="戴着像素墨镜的角色捧着一片西瓜" width="1920" height="1080" loading="lazy">
+          </button>
+          <figcaption><span>西瓜</span><span>10000002</span></figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="image-button" data-photo="2" aria-label="查看夜间合照大图">
+            <img src="photos/10000024-watermark.webp" alt="夜晚围在一起的角色与彩色灯光" width="1728" height="972" loading="lazy">
+          </button>
+          <figcaption><span>夜间合照</span><span>10000024</span></figcaption>
+        </figure>
+      </div>
+      <p class="notice">档案免费提供。引用请保留水印并注明来源，请勿商用、付费分发或转售。</p>
+    </section>
+
+    <section class="section" id="archive" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <div><h2 id="archive-title">归档统计</h2><p>2026 年 11 月 30 日快照</p></div>
+      </div>
+      <dl class="statistics">
+        <div><dt>去重玩家</dt><dd>39,993</dd></div>
+        <div><dt>装扮记录</dt><dd>144,891</dd></div>
+        <div><dt>照片墙原图</dt><dd>62,436</dd></div>
+      </dl>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div><h2 id="contact-title">取回自己的资料</h2><p>想找回自己账号的装扮记录或发布过的照片，可以联系维护者免费获取。请私下提供涉及个人信息的内容。</p></div>
+      <a class="primary" href="https://github.com/anan668">联系 anan668</a>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>OverField-Archive</span><a href="https://github.com/anan668/OverField-Archive">仓库与三语说明</a></footer>
+  <dialog id="viewer" aria-labelledby="viewer-label">
+    <div class="viewer-bar">
+      <h2 id="viewer-label">照片预览</h2>
+      <form method="dialog"><button type="submit" autofocus>关闭</button></form>
+    </div>
+    <img id="viewer-image" alt="">
+    <div class="viewer-controls">
+      <button id="previous" type="button">上一张</button>
+      <span id="position" aria-live="polite"></span>
+      <button id="next" type="button">下一张</button>
+    </div>
+  </dialog>
+</body>
+</html>
