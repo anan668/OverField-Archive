@@ -72,6 +72,14 @@ dialog img { display: block; width: 100%; max-height: 72vh; object-fit: contain;
 .viewer-details > div[hidden] { display: none; }
 .viewer-details dt { color: var(--muted); font-size: .85rem; }
 .viewer-details dd { overflow-wrap: anywhere; }
+.outfit { border-top: 1px solid var(--line); margin-top: 15px; padding-top: 10px; }
+.outfit summary { cursor: pointer; color: var(--blue); font-weight: 700; padding: 4px 0; }
+.outfit-note { font-size: .85rem; color: var(--muted); margin: 6px 0 10px; }
+.outfit-table-wrap { overflow-x: auto; margin-top: 10px; }
+.outfit-table { width: 100%; border-collapse: collapse; text-align: left; font-size: .9rem; }
+.outfit-table th, .outfit-table td { border-top: 1px solid var(--line); padding: 8px; vertical-align: top; }
+.outfit-table th:first-child, .outfit-table td:first-child { padding-left: 0; }
+.outfit-table code { font-size: .85em; white-space: nowrap; }
 dialog button { min-height: 44px; padding: 5px 12px; cursor: pointer; font: inherit; border: 1px solid var(--line); background: #fff; color: var(--ink); }
 @media (max-width: 820px) {
   .intro { grid-template-columns: 1fr; }

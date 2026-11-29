@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="《开放空间》玩家装扮与照片墙的非官方档案。">
   <title>开放空间玩家档案备份 · OverField-Archive</title>
-  <link rel="stylesheet" href="styles.css?v=photo-details">
+  <link rel="stylesheet" href="styles.css?v=outfit-details">
   <script src="photos.js?v=photo-details" defer></script>
-  <script src="gallery.js?v=photo-details" defer></script>
+  <script src="outfits.js?v=outfit-details" defer></script>
+  <script src="gallery.js?v=outfit-details" defer></script>
 </head>
 <body>
   <header class="wrap top">
@@ -63,6 +64,7 @@
         <div><dt>装扮记录</dt><dd>144,891</dd></div>
         <div><dt>照片墙原图</dt><dd>62,436</dd></div>
       </dl>
+      <p class="notice">点开照片后可查看装扮记录。487 张有关联的服装 ID，其中 281 张留有染色方案或色值，49 张有明确记录的角色 ID。</p>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
@@ -88,6 +90,21 @@
       <span id="position" aria-live="polite"></span>
       <button id="next" type="button">下一张</button>
     </div>
+    <details class="outfit" id="viewer-outfit" hidden>
+      <summary id="outfit-label">装扮记录</summary>
+      <dl class="viewer-details">
+        <div><dt>角色 ID</dt><dd id="outfit-character"></dd></div>
+        <div id="outfit-weapon-row" hidden><dt>武器 ID</dt><dd id="outfit-weapon"></dd></div>
+      </dl>
+      <p class="outfit-note" id="outfit-source" hidden>这张照片关联到合并后的同款穿搭记录，可查到服装 ID。染色需有逐张记录才显示。</p>
+      <p class="outfit-note" id="outfit-dye-note" hidden>“—”表示档案里没有该项数值。</p>
+      <div class="outfit-table-wrap">
+        <table class="outfit-table" aria-label="装扮部位、服装 ID 与染色参数">
+          <thead><tr><th scope="col">部位</th><th scope="col">服装名称与 ID</th><th scope="col">染色参数</th></tr></thead>
+          <tbody id="outfit-items"></tbody>
+        </table>
+      </div>
+    </details>
   </dialog>
 </body>
 </html>

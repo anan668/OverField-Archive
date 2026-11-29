@@ -36,6 +36,8 @@
 | 停服后 | 分批整理并发布照片墙与玩家装扮档案 | 计划中 |
 | 档案工具 | 个人外观查询、导出和兼容私服的恢复工具 | 规划中 |
 
+点开照片并展开「装扮记录」，可查看服装的部位、名称和 ID，以及已归档的染色方案编号、染色部位和 RGB 值。照片详情中有记录时，也会显示角色 ID 和武器 ID。
+
 完整原图和原始总库目前都留在本地。后面具体公开哪些，得看整理进度，也会先筛掉隐私信息并确认授权。
 
 ## 水印与使用
@@ -97,6 +99,8 @@ Players are deduplicated by player ID, and photos by photo ID. One player can sh
 | After shutdown | Photo Wall and outfit records released in batches | Planned |
 | Archive tools | Personal lookup, export, and restoration on compatible servers | Planned |
 
+Open a photo and expand its outfit record to see item slots, names, and IDs, along with archived dye scheme numbers, dye positions, and RGB values. Character and weapon IDs are shown when recorded in the photo details.
+
 The full original images and raw player database stay local. What gets published depends on cleanup progress, privacy filtering, and permissions.
 
 ### Watermarks and reuse
@@ -155,6 +159,8 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 | 写真ウォールの初回公開 | 初期の写真 487 枚（透かし入り） | [写真ギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
 | サービス終了後 | 写真ウォールとコーデ資料を順次公開 | 計画中 |
 | アーカイブ用ツール | 個別検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
+
+写真を開いて「装扮记录」を展開すると、装備部位、衣装名と ID、記録されている染色スキーム番号、染色部位、RGB 値を確認できます。写真の詳細に記録がある場合は、キャラクター ID と武器 ID も表示します。
 
 原画像のフルバックアップと元データは手元で保管しています。どこまで公開するかは、整理の進み具合やプライバシー確認、権利者の許諾状況を見て判断します。
 

@@ -17,12 +17,75 @@ const nextPage = document.querySelector('#page-next');
 const pagePosition = document.querySelector('#page-position');
 const galleryTitle = document.querySelector('#gallery-title');
 const noResults = document.querySelector('#no-results');
+const outfitPanel = document.querySelector('#viewer-outfit');
+const outfitLabel = document.querySelector('#outfit-label');
+const outfitItems = document.querySelector('#outfit-items');
+const outfitCharacter = document.querySelector('#outfit-character');
+const outfitWeapon = document.querySelector('#outfit-weapon');
+const outfitWeaponRow = document.querySelector('#outfit-weapon-row');
+const outfitSource = document.querySelector('#outfit-source');
+const outfitDyeNote = document.querySelector('#outfit-dye-note');
+const slotNames = {
+  hat: '帽子', hair: '发型', clothes: '服装', ornament: '饰品',
+  pend_top: '头顶挂饰', pend_chest: '胸前挂饰', pend_pelvis: '腰部挂饰',
+  pend_upface: '上脸挂饰', pend_downface: '下脸挂饰',
+  pend_left_hand: '左手挂饰', pend_right_hand: '右手挂饰',
+  pend_leftfoot: '左脚挂饰', pend_rightfoot: '右脚挂饰',
+};
 const pageSize = 24;
 let filtered = archivePhotos;
 let viewerPhotos = archivePhotos;
 let page = 0;
 let active = 0;
 let trigger;
+
+function renderOutfit(id) {
+  const outfit = archiveOutfits[id];
+  outfitPanel.hidden = !outfit;
+  if (!outfit) {
+    outfitItems.replaceChildren();
+    return;
+  }
+  const items = outfit.items ?? [];
+  outfitLabel.textContent = `装扮记录（${items.length} 件）`;
+  outfitCharacter.textContent = outfit.characterId ?? '未记录';
+  outfitWeaponRow.hidden = outfit.weaponId == null;
+  outfitWeapon.textContent = outfit.weaponId ?? '';
+  outfitSource.hidden = outfit.source !== 'grouped';
+  outfitDyeNote.hidden = !items.some(item => item.dyes?.length);
+  outfitItems.replaceChildren(...items.map(item => {
+    const row = document.createElement('tr');
+    const slot = document.createElement('td');
+    slot.textContent = slotNames[item.slot] ?? item.slot ?? '—';
+    const fashion = document.createElement('td');
+    const fashionId = document.createElement('code');
+    fashionId.textContent = String(item.fashionId);
+    if (item.name) {
+      const name = document.createElement('div');
+      name.textContent = item.name;
+      fashion.append(name);
+    }
+    fashion.append(fashionId);
+    const colors = document.createElement('td');
+    if (item.dyes?.length) {
+      for (const dye of item.dyes) {
+        const scheme = document.createElement('div');
+        const unlocked = dye.unlocked == null ? '' : dye.unlocked ? ' · 已解锁' : ' · 未解锁';
+        scheme.textContent = `方案 ${dye.schemeIndex ?? '—'}${unlocked}`;
+        colors.append(scheme);
+        for (const color of dye.colors ?? []) {
+          const entry = document.createElement('div');
+          entry.textContent = `部位 ${color.pos ?? '—'} · RGB(${color.red ?? '—'}, ${color.green ?? '—'}, ${color.blue ?? '—'})`;
+          colors.append(entry);
+        }
+      }
+    } else {
+      colors.textContent = '—';
+    }
+    row.append(slot, fashion, colors);
+    return row;
+  }));
+}
 
 function showPhoto(index) {
   active = (index + viewerPhotos.length) % viewerPhotos.length;
@@ -37,11 +100,13 @@ function showPhoto(index) {
     value.textContent = detail ?? '';
   }
   position.textContent = `${active + 1} / ${viewerPhotos.length}`;
+  renderOutfit(photo.id);
 }
 
 function openPhoto(button, photos, index) {
   trigger = button;
   viewerPhotos = photos;
+  outfitPanel.open = false;
   const hasAlternatives = photos.length > 1;
   document.querySelector('#previous').disabled = !hasAlternatives;
   document.querySelector('#next').disabled = !hasAlternatives;
