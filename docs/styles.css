@@ -41,6 +41,10 @@ figcaption span + span, .count, dd { font-variant-numeric: tabular-nums; }
 h2 { font-size: clamp(1.6rem, 2.5vw, 2.65rem); line-height: 1.2; letter-spacing: -.055em; }
 .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); }
 .photo-grid .image-button img { aspect-ratio: 16 / 10; object-fit: contain; background: #e4e7ef; }
+.photo-grid figcaption > span { display: flex; min-width: 0; flex-direction: column; }
+.photo-grid figcaption strong { color: var(--ink); font-size: 1rem; overflow-wrap: anywhere; }
+.photo-grid figcaption span { overflow-wrap: anywhere; }
+.caption-details { flex-shrink: 0; text-align: right; white-space: nowrap; }
 .photo-search { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
 .photo-search input { width: min(15rem, 100%); min-height: 44px; padding: 7px 11px; background: #fff; font: inherit; border: 1px solid var(--line); }
 .page-controls { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 24px; }
@@ -63,6 +67,11 @@ dialog img { display: block; width: 100%; max-height: 72vh; object-fit: contain;
 .viewer-bar { margin-bottom: 10px; }
 .viewer-bar h2 { font-size: 1.05rem; letter-spacing: 0; }
 .viewer-controls { margin-top: 10px; }
+.viewer-details { display: flex; flex-wrap: wrap; gap: 6px 22px; padding: 12px 0 3px; }
+.viewer-details > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 7px; }
+.viewer-details > div[hidden] { display: none; }
+.viewer-details dt { color: var(--muted); font-size: .85rem; }
+.viewer-details dd { overflow-wrap: anywhere; }
 dialog button { min-height: 44px; padding: 5px 12px; cursor: pointer; font: inherit; border: 1px solid var(--line); background: #fff; color: var(--ink); }
 @media (max-width: 820px) {
   .intro { grid-template-columns: 1fr; }

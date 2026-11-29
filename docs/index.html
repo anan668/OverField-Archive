@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="《开放空间》玩家装扮与照片墙的非官方档案。">
   <title>开放空间玩家档案备份 · OverField-Archive</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="photos.js" defer></script>
-  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=photo-details">
+  <script src="photos.js?v=photo-details" defer></script>
+  <script src="gallery.js?v=photo-details" defer></script>
 </head>
 <body>
   <header class="wrap top">
@@ -37,14 +37,14 @@
 
     <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
       <div class="section-heading">
-        <div><h2 id="gallery-title" tabindex="-1">照片廊</h2><p>最早一批的带水印照片，按照片编号排列。</p></div>
+        <div><h2 id="gallery-title" tabindex="-1">照片廊</h2><p>最早一批的带水印照片，按编号排列。点开照片可看已归档的详情。</p></div>
         <span class="count" id="photo-count" aria-live="polite">487 张照片</span>
       </div>
-      <label class="photo-search">按照片编号查找
-        <input id="photo-search" type="search" inputmode="numeric" placeholder="例如 10000024" autocomplete="off">
+      <label class="photo-search">搜索照片
+        <input id="photo-search" type="search" placeholder="照片编号、标题或作者" autocomplete="off">
       </label>
       <div class="photo-grid" id="photo-grid"></div>
-      <p id="no-results" hidden>没有找到这个编号的照片。</p>
+      <p id="no-results" hidden>没有找到匹配的照片。</p>
       <div class="page-controls" id="page-controls" aria-label="照片分页" hidden>
         <button id="page-previous" type="button">上一页</button>
         <span id="page-position" aria-live="polite"></span>
@@ -77,6 +77,12 @@
       <form method="dialog"><button type="submit" autofocus>关闭</button></form>
     </div>
     <img id="viewer-image" alt="">
+    <dl class="viewer-details">
+      <div><dt>照片编号</dt><dd id="viewer-id"></dd></div>
+      <div id="viewer-author-row" hidden><dt>作者</dt><dd id="viewer-author"></dd></div>
+      <div id="viewer-date-row" hidden><dt>归档记录时间</dt><dd id="viewer-date"></dd></div>
+      <div id="viewer-likes-row" hidden><dt>采集时点赞</dt><dd id="viewer-likes"></dd></div>
+    </dl>
     <div class="viewer-controls">
       <button id="previous" type="button">上一张</button>
       <span id="position" aria-live="polite"></span>

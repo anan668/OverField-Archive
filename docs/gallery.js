@@ -2,6 +2,12 @@ const viewer = document.querySelector('#viewer');
 const image = document.querySelector('#viewer-image');
 const label = document.querySelector('#viewer-label');
 const position = document.querySelector('#position');
+const viewerId = document.querySelector('#viewer-id');
+const viewerFields = [
+  { key: 'author', row: document.querySelector('#viewer-author-row'), value: document.querySelector('#viewer-author') },
+  { key: 'recordedAt', row: document.querySelector('#viewer-date-row'), value: document.querySelector('#viewer-date') },
+  { key: 'likes', row: document.querySelector('#viewer-likes-row'), value: document.querySelector('#viewer-likes') },
+];
 const grid = document.querySelector('#photo-grid');
 const search = document.querySelector('#photo-search');
 const count = document.querySelector('#photo-count');
@@ -23,7 +29,13 @@ function showPhoto(index) {
   const photo = viewerPhotos[active];
   image.src = `photos/${photo.file}`;
   image.alt = photo.title ?? `照片墙照片 ${photo.id}`;
-  label.textContent = photo.title ? `${photo.title} · ${photo.id}` : `照片 ${photo.id}`;
+  label.textContent = photo.title ?? `照片 ${photo.id}`;
+  viewerId.textContent = photo.id;
+  for (const { key, row, value } of viewerFields) {
+    const detail = photo[key];
+    row.hidden = detail == null;
+    value.textContent = detail ?? '';
+  }
   position.textContent = `${active + 1} / ${viewerPhotos.length}`;
 }
 
@@ -45,7 +57,7 @@ function renderPage() {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'image-button';
-    button.setAttribute('aria-label', `查看照片 ${photo.id} 大图`);
+    button.setAttribute('aria-label', `查看${photo.title ?? '照片 ' + photo.id}的大图`);
     const thumbnail = document.createElement('img');
     thumbnail.src = `photos/${photo.file}`;
     thumbnail.alt = photo.title ?? '';
@@ -56,11 +68,29 @@ function renderPage() {
     button.append(thumbnail);
     button.addEventListener('click', () => openPhoto(button, photos, start + index));
     const caption = document.createElement('figcaption');
-    const title = document.createElement('span');
+    const captionCopy = document.createElement('span');
+    const title = document.createElement('strong');
     const id = document.createElement('span');
-    title.textContent = photo.title ?? '照片编号';
+    const captionDetails = document.createElement('span');
+    captionDetails.className = 'caption-details';
+    title.textContent = photo.title ?? `照片 ${photo.id}`;
     id.textContent = photo.id;
-    caption.append(title, id);
+    if (photo.recordedAt) {
+      const date = document.createElement('time');
+      date.dateTime = photo.recordedAt.slice(0, 10);
+      date.textContent = photo.recordedAt.slice(0, 10);
+      date.title = '归档记录日期';
+      captionDetails.append(date);
+    }
+    if (photo.author) {
+      const author = document.createElement('span');
+      author.textContent = photo.author;
+      captionCopy.append(title, author);
+    } else {
+      captionCopy.append(title);
+    }
+    if (photo.title) captionDetails.append(id);
+    caption.append(captionCopy, captionDetails);
     figure.append(button, caption);
     return figure;
   });
@@ -85,9 +115,11 @@ function movePage(delta) {
 
 const cover = document.querySelector('#cover-photo');
 cover.addEventListener('click', () => openPhoto(cover, archivePhotos, 0));
+const normalize = value => value.normalize('NFKC').trim().toLowerCase();
 search.addEventListener('input', () => {
-  const term = search.value.trim();
-  filtered = term ? archivePhotos.filter(photo => photo.id.includes(term)) : archivePhotos;
+  const term = normalize(search.value);
+  filtered = term ? archivePhotos.filter(({ id, title = '', author = '' }) =>
+    [id, title, author].some(field => normalize(field).includes(term))) : archivePhotos;
   page = 0;
   renderPage();
 });
