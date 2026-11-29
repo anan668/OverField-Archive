@@ -1,10 +1,12 @@
 # 开放空间玩家档案备份
 
-[简体中文](#zh-cn) · [English](#en-us) · [日本語](#ja-jp) · [照片廊 / Photo Gallery / 写真ギャラリー](https://anan668.github.io/OverField-Archive/)
+**[打开照片廊 · Photo Gallery · 写真ギャラリー](https://anan668.github.io/OverField-Archive/#gallery)**
+
+[简体中文](#zh-cn) · [English](#en-us) · [日本語](#ja-jp)
 
 <a name="zh-cn"></a>
 
-**OverField-Archive** 是我为《开放空间》（OverField）做的非官方备份档案。最开始只是想留住大家在游戏里搭过的衣服，后来顺带把整个照片墙、还有玩家在游戏房间里实际穿过的外观也一起存了下来，方便停服之后还能找回自己的穿搭和照片。
+**OverField-Archive** 是《开放空间》（OverField）的非官方备份档案，保存玩家装扮和照片墙图片，方便大家在停服后找回自己的装扮和照片。
 
 ## 档案里有什么
 
@@ -30,8 +32,7 @@
 
 | 阶段 | 内容 | 状态 |
 | --- | --- | --- |
-| 首轮试发布 | 3 张带水印的照片墙预览 | [浏览样本](docs/photos/) |
-| 后续照片墙批次 | 从照片墙最早一段的 487 张候选照片中继续整理 | 待整理 |
+| 首批照片墙 | 最早一批的 487 张带水印照片 | [打开照片廊](https://anan668.github.io/OverField-Archive/#gallery) |
 | 停服后 | 分批整理并发布照片墙与玩家装扮档案 | 计划中 |
 | 档案工具 | 个人外观查询、导出和兼容私服的恢复工具 | 规划中 |
 
@@ -66,7 +67,7 @@ Free Archive · Not for Sale
 
 ## OverField Player Archive
 
-**OverField-Archive** is a personal, unofficial backup of OverField player outfits and Photo Wall images. I started it just to save outfits people put together in-game, and later expanded it to cover the Photo Wall and the outfits players actually wore in game rooms, so everyone still has a way to find their looks and photos after shutdown.
+**OverField-Archive** is an unofficial backup of OverField player outfits and Photo Wall images, so players can find their own outfits and photos after the game shuts down.
 
 ### What's in the archive
 
@@ -92,8 +93,7 @@ Players are deduplicated by player ID, and photos by photo ID. One player can sh
 
 | Stage | Contents | Status |
 | --- | --- | --- |
-| First preview | Three watermarked Photo Wall samples | [Browse samples](docs/photos/) |
-| Later Photo Wall releases | Selected from an initial pool of 487 early Photo Wall images | Pending review |
+| First Photo Wall release | 487 watermarked images from the earliest batch | [Open the gallery](https://anan668.github.io/OverField-Archive/#gallery) |
 | After shutdown | Photo Wall and outfit records released in batches | Planned |
 | Archive tools | Personal lookup, export, and restoration on compatible servers | Planned |
 
@@ -126,7 +126,7 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 
 ## 『OverField』プレイヤーアーカイブ
 
-**OverField-Archive** は、『OverField』のプレイヤーコーデと写真ウォールの画像を保存している個人の非公式アーカイブです。もともとはゲーム内で組んだコーデを残したくて始めましたが、その後は写真ウォール全体や、実際のゲームルームでプレイヤーが着ていた外見もあわせて保存するようになりました。サービス終了後も、当時のコーデや写真を見返せるようにしておくのが目的です。
+**OverField-Archive** は、『OverField』の非公式アーカイブです。サービス終了後もプレイヤーが自分のコーディネートや写真を見つけられるよう、コーディネートの記録と写真ウォールの画像を保存しています。
 
 ### 保存している資料
 
@@ -152,8 +152,7 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 
 | 段階 | 内容 | 状況 |
 | --- | --- | --- |
-| 初回プレビュー | 透かし入りの写真ウォール画像 3 枚 | [サンプルを見る](docs/photos/) |
-| 写真ウォールの追加公開 | 初期の写真 487 枚を候補として整理 | 確認前 |
+| 写真ウォールの初回公開 | 初期の写真 487 枚（透かし入り） | [写真ギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
 | サービス終了後 | 写真ウォールとコーデ資料を順次公開 | 計画中 |
 | アーカイブ用ツール | 個別検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
 

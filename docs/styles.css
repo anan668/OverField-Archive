@@ -40,6 +40,13 @@ figcaption span + span, .count, dd { font-variant-numeric: tabular-nums; }
 .count { color: var(--blue); font-size: .9rem; white-space: nowrap; }
 h2 { font-size: clamp(1.6rem, 2.5vw, 2.65rem); line-height: 1.2; letter-spacing: -.055em; }
 .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); }
+.photo-grid .image-button img { aspect-ratio: 16 / 10; object-fit: contain; background: #e4e7ef; }
+.photo-search { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+.photo-search input { width: min(15rem, 100%); min-height: 44px; padding: 7px 11px; background: #fff; font: inherit; border: 1px solid var(--line); }
+.page-controls { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 24px; }
+.page-controls[hidden] { display: none; }
+.page-controls button { min-height: 44px; padding: 5px 14px; cursor: pointer; font: inherit; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+.page-controls button:disabled { opacity: .48; cursor: default; }
 .notice { margin-top: 17px; color: var(--muted); font-size: .92rem; }
 .statistics { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); border-block: 1px solid var(--line); }
 .statistics > div { display: flex; flex-direction: column-reverse; padding: 19px clamp(10px,3vw,35px); border-inline-start: 1px solid var(--line); }

@@ -6,6 +6,7 @@
   <meta name="description" content="《开放空间》玩家装扮与照片墙的非官方档案。">
   <title>开放空间玩家档案备份 · OverField-Archive</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="photos.js" defer></script>
   <script src="gallery.js" defer></script>
 </head>
 <body>
@@ -22,12 +23,12 @@
       <div class="intro-copy">
         <p class="eyebrow">《开放空间》非官方档案</p>
         <h1 id="title">开放空间<br>玩家档案备份</h1>
-        <p class="lede">留住曾经搭过的衣服，也留住拍过的照片。</p>
+        <p class="lede">方便大家在停服后找回自己的装扮和照片。</p>
         <p class="support">备份来自照片墙和游戏房间的玩家装扮。历史照片墙已完成一轮备份，新投稿也会继续收录。</p>
         <a class="primary" href="#gallery">浏览照片廊</a>
       </div>
       <figure class="cover">
-        <button type="button" class="image-button" data-photo="0" aria-label="查看海边照片大图">
+        <button type="button" class="image-button" id="cover-photo" aria-label="查看海边照片大图">
           <img src="photos/10000001-watermark.webp" alt="蓝天与海岸边站着一位黑发角色" width="1793" height="1009" fetchpriority="high">
         </button>
         <figcaption><span>照片墙早期影像</span><span>照片编号 10000001</span></figcaption>
@@ -36,29 +37,20 @@
 
     <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
       <div class="section-heading">
-        <div><h2 id="gallery-title">照片廊</h2><p>从照片墙早期档案中选出的带水印样本。</p></div>
-        <span class="count">3 张预览</span>
+        <div><h2 id="gallery-title" tabindex="-1">照片廊</h2><p>最早一批的带水印照片，按照片编号排列。</p></div>
+        <span class="count" id="photo-count" aria-live="polite">487 张照片</span>
       </div>
-      <div class="photo-grid">
-        <figure>
-          <button type="button" class="image-button" data-photo="0" aria-label="查看海边照片大图">
-            <img src="photos/10000001-watermark.webp" alt="蓝天与海岸边站着一位黑发角色" width="1793" height="1009">
-          </button>
-          <figcaption><span>海边</span><span>10000001</span></figcaption>
-        </figure>
-        <figure>
-          <button type="button" class="image-button" data-photo="1" aria-label="查看西瓜照片大图">
-            <img src="photos/10000002-watermark.webp" alt="戴着像素墨镜的角色捧着一片西瓜" width="1920" height="1080" loading="lazy">
-          </button>
-          <figcaption><span>西瓜</span><span>10000002</span></figcaption>
-        </figure>
-        <figure>
-          <button type="button" class="image-button" data-photo="2" aria-label="查看夜间合照大图">
-            <img src="photos/10000024-watermark.webp" alt="夜晚围在一起的角色与彩色灯光" width="1728" height="972" loading="lazy">
-          </button>
-          <figcaption><span>夜间合照</span><span>10000024</span></figcaption>
-        </figure>
+      <label class="photo-search">按照片编号查找
+        <input id="photo-search" type="search" inputmode="numeric" placeholder="例如 10000024" autocomplete="off">
+      </label>
+      <div class="photo-grid" id="photo-grid"></div>
+      <p id="no-results" hidden>没有找到这个编号的照片。</p>
+      <div class="page-controls" id="page-controls" aria-label="照片分页" hidden>
+        <button id="page-previous" type="button">上一页</button>
+        <span id="page-position" aria-live="polite"></span>
+        <button id="page-next" type="button">下一页</button>
       </div>
+      <noscript><p>请启用 JavaScript 浏览照片，或从 GitHub 打开<a href="https://github.com/anan668/OverField-Archive/tree/main/docs/photos">照片文件列表</a>。</p></noscript>
       <p class="notice">档案免费提供。引用请保留水印并注明来源，请勿商用、付费分发或转售。</p>
     </section>
 
