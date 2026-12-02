@@ -2,7 +2,7 @@
 
 **[打开完整照片墙 · Full Photo Wall · 写真ウォール全体](https://ananbox.com/gallery/)**
 
-[永久网站](https://ananbox.com/)
+**[玩家装扮 · Player Outfits · プレイヤーのコーデ](https://ananbox.com/gallery/outfits/)** · [永久网站](https://ananbox.com/)
 
 [简体中文](#zh-cn) · [English](#en-us) · [日本語](#ja-jp)
 
@@ -15,7 +15,7 @@
 - **玩家装扮**：来自照片墙和游戏房间的历史穿搭记录，包括当时实际穿戴的发型、服装、饰品和已采集到的染色信息。
 - **照片墙**：已完成一轮历史原图备份，并已将 62,436 张照片的压缩副本上传至照片墙。
 
-这些数据可以用来回看过去的穿搭、找回上传过的照片，以后也可以用来在兼容的个人私服里恢复外观。个人查询、数据导出和一键恢复还在规划中。
+现在可以按昵称查找玩家装扮，同一玩家的照片墙和房间穿搭归在一起，可逐套查看。按账号查询完整档案、数据导出和一键恢复还在规划中。
 
 ## 归档规模
 
@@ -37,7 +37,8 @@
 | 完整照片墙 | **62,436 张照片**的 WebP 压缩副本 | 已全部上传，[打开照片墙](https://ananbox.com/gallery/) |
 | 早期照片廊 | 最早一批的 487 张带水印照片及已有装扮资料 | [打开旧照片廊](https://anan668.github.io/OverField-Archive/#gallery) |
 | 照片关联装扮 | 52,068 张照片有关联的装扮记录 | 完整照片墙可查看 |
-| 档案工具 | 个人外观查询、导出和兼容私服的恢复工具 | 规划中 |
+| 玩家装扮 | **41,578 位玩家、154,806 套装扮**，每套标明记录来源 | [按昵称查找装扮](https://ananbox.com/gallery/outfits/) |
+| 档案工具 | 按账号查询完整档案、导出和兼容私服的恢复工具 | 规划中 |
 
 完整照片墙中，36,452 张照片有可关联的标题，52,068 张可以展开查看关联装扮记录。部分记录来自玩家留档，未必是拍照时的穿搭；没有可靠对应资料的照片会显示暂无记录。
 
@@ -75,7 +76,7 @@ Free Archive · Not for Sale
 - **Player outfits:** Historical looks from the Photo Wall and in-game rooms, including equipped hairstyles, clothing, accessories, and whatever dye data was captured.
 - **Photo Wall:** A full pass of historical originals has been backed up, and compressed copies of 62,436 photos have been uploaded.
 
-You can use these records to look back at old outfits, recover photos you posted, or eventually restore looks on a compatible personal server. Personal lookup, export, and one-click restoration are still planned.
+Search by nickname to browse a player's archived outfits from the Photo Wall and in-game rooms, one outfit at a time. Full archive lookup by account, export, and one-click restoration are still planned.
 
 ### Archive snapshot
 
@@ -97,7 +98,8 @@ Players are deduplicated by player ID, and photos by photo ID. One player can sh
 | Complete Photo Wall | WebP copies of **62,436 photos** | Uploaded; [open the Photo Wall](https://ananbox.com/gallery/) |
 | Early gallery | 487 watermarked photos and available outfit details | [Open the original gallery](https://anan668.github.io/OverField-Archive/#gallery) |
 | Linked outfit records | Outfit records associated with 52,068 photos | Available on the complete Photo Wall |
-| Archive tools | Personal lookup, export, and restoration on compatible servers | Planned |
+| Player outfits | **41,578 players and 154,806 outfits**, with the source shown for each outfit | [Find outfits by nickname](https://ananbox.com/gallery/outfits/) |
+| Archive tools | Full archive lookup by account, export, and restoration on compatible servers | Planned |
 
 The complete Photo Wall includes linked titles for 36,452 photos and expandable outfit records for 52,068 photos. Some outfits come from player archives and may not represent what was worn when the photo was taken. Photos without a reliable match show no linked record.
 
@@ -133,7 +135,7 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 - **プレイヤーのコーディネート**：写真ウォールとゲームルームで記録した外見です。当時身に着けていた髪型、衣装、アクセサリー、取得できた染色情報を含みます。
 - **写真ウォール**：過去の投稿画像の原画像バックアップを一通り完了し、62,436 枚の圧縮画像をアップロードしました。
 
-過去のコーデや自分が投稿した写真の振り返り用としてだけでなく、対応する個人サーバーで外見を復元する際のデータとしても使えます。個別検索、データ書き出し、ワンクリック復元は今後の予定です。
+ニックネームで検索し、同じプレイヤーの写真ウォールとゲームルームのコーデを一着ずつ確認できます。アカウント単位での全記録の検索、データ書き出し、ワンクリック復元は今後の予定です。
 
 ### 保存件数
 
@@ -155,7 +157,8 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 | 写真ウォール全体 | **62,436 枚**の WebP 圧縮画像 | アップロード完了、[写真ウォールを開く](https://ananbox.com/gallery/) |
 | 初期ギャラリー | 初期の写真 487 枚（透かし入り）と収録済みのコーデ情報 | [元のギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
 | 写真に関連するコーデ | 52,068 枚に関連するコーデ記録 | 写真ウォール全体で閲覧可能 |
-| アーカイブ用ツール | 個別検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
+| プレイヤーのコーデ | **41,578 人、154,806 件**のコーデ。各コーデに記録元を表示 | [ニックネームでコーデを検索](https://ananbox.com/gallery/outfits/) |
+| アーカイブ用ツール | アカウント単位での全記録の検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
 
 写真ウォール全体では、36,452 枚に関連タイトルがあり、52,068 枚で関連するコーデ記録を開いて確認できます。一部はプレイヤーの保存記録で、撮影時のコーデとは限りません。確実な対応情報がない写真には記録がないことを表示します。
 
