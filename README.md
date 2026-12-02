@@ -1,6 +1,6 @@
 # 开放空间玩家档案备份
 
-**[打开照片廊 · Photo Gallery · 写真ギャラリー](https://anan668.github.io/OverField-Archive/#gallery)**
+**[打开完整照片墙 · Full Photo Wall · 写真ウォール全体](https://anan668.github.io/OverField-Archive-R2-Test/#gallery)**
 
 [简体中文](#zh-cn) · [English](#en-us) · [日本語](#ja-jp)
 
@@ -11,13 +11,13 @@
 ## 档案里有什么
 
 - **玩家装扮**：来自照片墙和游戏房间的历史穿搭记录，包括当时实际穿戴的发型、服装、饰品和已采集到的染色信息。
-- **照片墙**：已经完成一轮历史原图备份，采集还在继续跑，后面新发的照片也会陆续补进来。
+- **照片墙**：已完成一轮历史原图备份，并已将 62,436 张照片的压缩副本上传至照片墙。
 
 这些数据可以用来回看过去的穿搭、找回上传过的照片，以后也可以用来在兼容的个人私服里恢复外观。个人查询、数据导出和一键恢复还在规划中。
 
 ## 归档规模
 
-下面是 **2026 年 11 月 30 日**的快照数据。采集还在跑，数字会跟着更新。
+下面是 **2026 年 11 月 30 日**的本地档案快照数据。
 
 | 档案 | 去重玩家 | 装扮记录 | 照片原图 |
 | --- | ---: | ---: | ---: |
@@ -32,30 +32,27 @@
 
 | 阶段 | 内容 | 状态 |
 | --- | --- | --- |
-| 首批照片墙 | 最早一批的 487 张带水印照片 | [打开照片廊](https://anan668.github.io/OverField-Archive/#gallery) |
-| 停服后 | 分批整理并发布照片墙与玩家装扮档案 | 计划中 |
+| 完整照片墙 | **62,436 张照片**的 WebP 压缩副本 | 已全部上传，[打开照片墙](https://anan668.github.io/OverField-Archive-R2-Test/#gallery) |
+| 早期照片廊 | 最早一批的 487 张带水印照片及已有装扮资料 | [打开旧照片廊](https://anan668.github.io/OverField-Archive/#gallery) |
+| 照片关联装扮 | 52,068 张照片有关联的装扮记录 | 完整照片墙可查看 |
 | 档案工具 | 个人外观查询、导出和兼容私服的恢复工具 | 规划中 |
 
-点开照片并展开「装扮记录」，可查看服装的部位、名称和 ID，以及已归档的染色方案编号、染色部位和 RGB 值。照片详情中有记录时，也会显示角色 ID 和武器 ID。
+完整照片墙中，36,452 张照片有可关联的标题，52,068 张可以展开查看关联装扮记录。部分记录来自玩家留档，未必是拍照时的穿搭；没有可靠对应资料的照片会显示暂无记录。
 
-完整原图和原始总库目前都留在本地。后面具体公开哪些，得看整理进度，也会先筛掉隐私信息并确认授权。
+本地保留完整 JPG 原图和原始玩家数据库；线上完整照片墙使用压缩后的 WebP 副本，原始玩家数据库未公开。
 
 ## 水印与使用
 
-照片墙公开预览会加上下面这两行水印：
+旧照片廊的公开预览使用以下水印；完整照片墙的压缩副本没有添加水印：
 
 ```text
 Not for Commercial Use
 Free Archive · Not for Sale
 ```
 
-本仓库公开的所有档案均免费提供。引用、转载或做视频时，请保留原作者署名和水印，并注明本仓库链接。请勿用于商业用途、付费分发或转售。
+照片由玩家发布，此处仅作存档备份。引用、转载或做视频时，请注明来源；如图片已有作者署名或水印，请予以保留。请勿用于商业用途或转售。
 
 <!-- 发布备忘：水印仅加在公开预览副本上，可在几处候选区域之间变换位置，避免遮挡画面主体。本地原图保留无水印版本。 -->
-
-## 免费获取与联系
-
-如果你想单独拿回自己账号的装扮记录或发过的照片，直接联系我就行，完全免费，不用找第三方花钱。涉及隐私的信息请私下发给我。[联系维护者 anan668](https://github.com/anan668)
 
 ### 免责声明与法规参考（中国大陆）
 
@@ -74,13 +71,13 @@ Free Archive · Not for Sale
 ### What's in the archive
 
 - **Player outfits:** Historical looks from the Photo Wall and in-game rooms, including equipped hairstyles, clothing, accessories, and whatever dye data was captured.
-- **Photo Wall:** A full pass of historical full-resolution images is done. Collection is still running to pick up new posts.
+- **Photo Wall:** A full pass of historical originals has been backed up, and compressed copies of 62,436 photos have been uploaded.
 
 You can use these records to look back at old outfits, recover photos you posted, or eventually restore looks on a compatible personal server. Personal lookup, export, and one-click restoration are still planned.
 
 ### Archive snapshot
 
-Numbers are from **November 30, 2026** and will keep growing as collection runs.
+The local archive snapshot below is from **November 30, 2026**.
 
 | Collection | Unique players | Outfit records | Original photos |
 | --- | ---: | ---: | ---: |
@@ -95,28 +92,25 @@ Players are deduplicated by player ID, and photos by photo ID. One player can sh
 
 | Stage | Contents | Status |
 | --- | --- | --- |
-| First Photo Wall release | 487 watermarked images from the earliest batch | [Open the gallery](https://anan668.github.io/OverField-Archive/#gallery) |
-| After shutdown | Photo Wall and outfit records released in batches | Planned |
+| Complete Photo Wall | WebP copies of **62,436 photos** | Uploaded; [open the Photo Wall](https://anan668.github.io/OverField-Archive-R2-Test/#gallery) |
+| Early gallery | 487 watermarked photos and available outfit details | [Open the original gallery](https://anan668.github.io/OverField-Archive/#gallery) |
+| Linked outfit records | Outfit records associated with 52,068 photos | Available on the complete Photo Wall |
 | Archive tools | Personal lookup, export, and restoration on compatible servers | Planned |
 
-Open a photo and expand its outfit record to see item slots, names, and IDs, along with archived dye scheme numbers, dye positions, and RGB values. Character and weapon IDs are shown when recorded in the photo details.
+The complete Photo Wall includes linked titles for 36,452 photos and expandable outfit records for 52,068 photos. Some outfits come from player archives and may not represent what was worn when the photo was taken. Photos without a reliable match show no linked record.
 
-The full original images and raw player database stay local. What gets published depends on cleanup progress, privacy filtering, and permissions.
+The complete original JPG images and raw player database remain local. The complete online Photo Wall uses compressed WebP copies; the raw player database is not public.
 
 ### Watermarks and reuse
 
-Public Photo Wall previews will carry this two-line watermark:
+The original gallery uses the following watermark; the compressed copies in the complete Photo Wall do not have it:
 
 ```text
 Not for Commercial Use
 Free Archive · Not for Sale
 ```
 
-Everything published here is free. If you quote, repost, or use these materials in a video, keep the original creator credit and watermark, and link back to this repo. Do not use them commercially, put them behind a paywall, or resell them.
-
-### Getting your own records
-
-If you want a copy of your own account's outfit records or photos you posted, just reach out to me—it's free, no need to pay any third party. Please send personal info privately. [Contact anan668](https://github.com/anan668)
+Photos were posted by players and are preserved here as an archive. When sharing, credit the source and retain any existing creator credit or watermark. Do not use them commercially or resell them.
 
 ### Disclaimer & Legal References (US)
 
@@ -135,7 +129,7 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 ### 保存している資料
 
 - **プレイヤーのコーディネート**：写真ウォールとゲームルームで記録した外見です。当時身に着けていた髪型、衣装、アクセサリー、取得できた染色情報を含みます。
-- **写真ウォール**：過去の投稿画像の原画像バックアップは一通り完了しています。現在も収集を続けており、新しく投稿された画像も順次追加しています。
+- **写真ウォール**：過去の投稿画像の原画像バックアップを一通り完了し、62,436 枚の圧縮画像をアップロードしました。
 
 過去のコーデや自分が投稿した写真の振り返り用としてだけでなく、対応する個人サーバーで外見を復元する際のデータとしても使えます。個別検索、データ書き出し、ワンクリック復元は今後の予定です。
 
@@ -156,28 +150,25 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 
 | 段階 | 内容 | 状況 |
 | --- | --- | --- |
-| 写真ウォールの初回公開 | 初期の写真 487 枚（透かし入り） | [写真ギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
-| サービス終了後 | 写真ウォールとコーデ資料を順次公開 | 計画中 |
+| 写真ウォール全体 | **62,436 枚**の WebP 圧縮画像 | アップロード完了、[写真ウォールを開く](https://anan668.github.io/OverField-Archive-R2-Test/#gallery) |
+| 初期ギャラリー | 初期の写真 487 枚（透かし入り）と収録済みのコーデ情報 | [元のギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
+| 写真に関連するコーデ | 52,068 枚に関連するコーデ記録 | 写真ウォール全体で閲覧可能 |
 | アーカイブ用ツール | 個別検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
 
-写真を開いて「装扮记录」を展開すると、装備部位、衣装名と ID、記録されている染色スキーム番号、染色部位、RGB 値を確認できます。写真の詳細に記録がある場合は、キャラクター ID と武器 ID も表示します。
+写真ウォール全体では、36,452 枚に関連タイトルがあり、52,068 枚で関連するコーデ記録を開いて確認できます。一部はプレイヤーの保存記録で、撮影時のコーデとは限りません。確実な対応情報がない写真には記録がないことを表示します。
 
-原画像のフルバックアップと元データは手元で保管しています。どこまで公開するかは、整理の進み具合やプライバシー確認、権利者の許諾状況を見て判断します。
+JPG 原画像と元のプレイヤーデータベースは手元に保管しています。公開中の写真ウォール全体は圧縮した WebP 画像を使用し、元データベースは非公開です。
 
 ### 透かしと利用について
 
-写真ウォールの公開用プレビューには、次の 2 行の透かしを入れます。
+元のギャラリーのプレビューには以下の透かしがあります。写真ウォール全体の圧縮画像には透かしを追加していません。
 
 ```text
 Not for Commercial Use
 Free Archive · Not for Sale
 ```
 
-公開している資料はすべて無料です。引用、転載、動画での使用の際は、元の作者名と透かしを残し、このリポジトリへのリンクを添えてください。商用利用、有料配布、転売はやめてください。
-
-### ご自身の資料を受け取るには
-
-ご自身のアカウントのコーデ記録や投稿した写真が必要な場合は、管理人まで直接ご連絡ください。無料でお渡ししますので、第三者に支払う必要はありません。個人情報に関わるやり取りは非公開の手段でお送りください。[管理人 anan668](https://github.com/anan668)
+写真はプレイヤーが投稿したもので、ここでは保存目的で保管しています。引用・転載時は出典を明記し、元からある作者名や透かしを残してください。商用利用や転売はお控えください。
 
 ### 免責事項・関連法令（日本）
 
