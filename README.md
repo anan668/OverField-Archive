@@ -1,6 +1,6 @@
 # 开放空间玩家档案备份
 
-**[打开完整照片墙 · Full Photo Wall · 写真ウォール全体](https://anan668.github.io/OverField-Archive-R2-Test/#gallery)**
+**[打开完整照片墙 · Full Photo Wall · 写真ウォール全体](https://ananbox.com/gallery/)**
 
 [永久网站](https://ananbox.com/)
 
@@ -34,7 +34,7 @@
 
 | 阶段 | 内容 | 状态 |
 | --- | --- | --- |
-| 完整照片墙 | **62,436 张照片**的 WebP 压缩副本 | 已全部上传，[打开照片墙](https://anan668.github.io/OverField-Archive-R2-Test/#gallery) |
+| 完整照片墙 | **62,436 张照片**的 WebP 压缩副本 | 已全部上传，[打开照片墙](https://ananbox.com/gallery/) |
 | 早期照片廊 | 最早一批的 487 张带水印照片及已有装扮资料 | [打开旧照片廊](https://anan668.github.io/OverField-Archive/#gallery) |
 | 照片关联装扮 | 52,068 张照片有关联的装扮记录 | 完整照片墙可查看 |
 | 档案工具 | 个人外观查询、导出和兼容私服的恢复工具 | 规划中 |
@@ -94,7 +94,7 @@ Players are deduplicated by player ID, and photos by photo ID. One player can sh
 
 | Stage | Contents | Status |
 | --- | --- | --- |
-| Complete Photo Wall | WebP copies of **62,436 photos** | Uploaded; [open the Photo Wall](https://anan668.github.io/OverField-Archive-R2-Test/#gallery) |
+| Complete Photo Wall | WebP copies of **62,436 photos** | Uploaded; [open the Photo Wall](https://ananbox.com/gallery/) |
 | Early gallery | 487 watermarked photos and available outfit details | [Open the original gallery](https://anan668.github.io/OverField-Archive/#gallery) |
 | Linked outfit records | Outfit records associated with 52,068 photos | Available on the complete Photo Wall |
 | Archive tools | Personal lookup, export, and restoration on compatible servers | Planned |
@@ -152,7 +152,7 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 
 | 段階 | 内容 | 状況 |
 | --- | --- | --- |
-| 写真ウォール全体 | **62,436 枚**の WebP 圧縮画像 | アップロード完了、[写真ウォールを開く](https://anan668.github.io/OverField-Archive-R2-Test/#gallery) |
+| 写真ウォール全体 | **62,436 枚**の WebP 圧縮画像 | アップロード完了、[写真ウォールを開く](https://ananbox.com/gallery/) |
 | 初期ギャラリー | 初期の写真 487 枚（透かし入り）と収録済みのコーデ情報 | [元のギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
 | 写真に関連するコーデ | 52,068 枚に関連するコーデ記録 | 写真ウォール全体で閲覧可能 |
 | アーカイブ用ツール | 個別検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
