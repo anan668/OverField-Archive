@@ -2,45 +2,43 @@
 
 **[打开完整照片墙 · Full Photo Wall · 写真ウォール全体](https://ananbox.com/gallery/)**
 
-**[玩家装扮 · Player Outfits · プレイヤーのコーデ](https://ananbox.com/gallery/outfits/)** · [永久网站](https://ananbox.com/)
+**[玩家装扮 · Player Outfits · プレイヤーのコーデ](https://ananbox.com/gallery/#outfits)** · [永久网站](https://ananbox.com/)
 
 [简体中文](#zh-cn) · [English](#en-us) · [日本語](#ja-jp)
 
 <a name="zh-cn"></a>
 
-**OverField-Archive** 是《开放空间》（OverField）的非官方备份档案，保存玩家装扮和照片墙图片，方便大家在停服后找回自己的装扮和照片。
+**OverField-Archive** 是《开放空间》（OverField）停服后的非官方最终存档，供玩家回看留存的照片和装扮。档案停止收集新投稿，目前没有继续更新数据的计划。
 
 ## 档案里有什么
 
 - **玩家装扮**：来自照片墙和游戏房间的历史穿搭记录，包括当时实际穿戴的发型、服装、饰品和已采集到的染色信息。
-- **照片墙**：已完成一轮历史原图备份，并已将 62,436 张照片的压缩副本上传至照片墙。
+- **照片墙**：照片墙现已公开 62,516 张照片的 WebP 副本。
 
-现在可以按昵称查找玩家装扮，同一玩家的照片墙和房间穿搭归在一起，可逐套查看。按账号查询完整档案、数据导出和一键恢复还在规划中。
+现在可以按昵称查找玩家装扮，同一玩家的照片墙和房间穿搭归在一起，可逐套查看。
 
 ## 归档规模
 
-下面是 **2026 年 11 月 30 日**的本地档案快照数据。
+下面是 **2026 年 12 月 5 日**的最终存档。前两行是来源库记录数，合并发布的套数按网站的穿搭与染色规则去重。
 
 | 档案 | 去重玩家 | 装扮记录 | 照片原图 |
 | --- | ---: | ---: | ---: |
-| 照片墙装扮库 | 22,132 | 43,179 | |
-| 游戏房间装扮库 | 21,283 | 103,185 | |
-| 合并后的玩家总库 | **39,993** | **144,891** | |
-| 照片墙原图备份 | | | **62,436** |
+| 照片墙装扮库 | 22,195 | 43,325 | |
+| 游戏房间装扮库 | 23,594 | 117,119 | |
+| 合并发布的玩家装扮 | **42,122** | **158,471** | |
+| 照片墙原图备份 | | | **62,516** |
 
 玩家人数按玩家 ID 去重，同一个人可能同时出现在两个来源，也可能存有多套装扮；原图数量按独立照片编号统计。
 
-## 公开样本与后续发布
+## 公开档案
 
 | 阶段 | 内容 | 状态 |
 | --- | --- | --- |
-| 完整照片墙 | **62,436 张照片**的 WebP 压缩副本 | 已全部上传，[打开照片墙](https://ananbox.com/gallery/) |
+| 完整照片墙 | **62,516 张照片**的 WebP 压缩副本 | 已全部上传，[打开照片墙](https://ananbox.com/gallery/) |
 | 早期照片廊 | 最早一批的 487 张带水印照片及已有装扮资料 | [打开旧照片廊](https://anan668.github.io/OverField-Archive/#gallery) |
-| 照片关联装扮 | 52,068 张照片有关联的装扮记录 | 完整照片墙可查看 |
-| 玩家装扮 | **41,578 位玩家、154,806 套装扮**，每套标明记录来源 | [按昵称查找装扮](https://ananbox.com/gallery/outfits/) |
-| 档案工具 | 按账号查询完整档案、导出和兼容私服的恢复工具 | 规划中 |
+| 玩家装扮 | **42,122 位玩家、158,471 套装扮**，每套标明记录来源 | [按昵称查找装扮](https://ananbox.com/gallery/#outfits) |
 
-完整照片墙中，36,452 张照片有可关联的标题，52,068 张可以展开查看关联装扮记录。部分记录来自玩家留档，未必是拍照时的穿搭；没有可靠对应资料的照片会显示暂无记录。
+照片会显示能对应到编号的作者、标题和装扮记录。缺少可靠资料时保留照片编号。玩家留档里的穿搭可能与拍照时不同。
 
 本地保留完整 JPG 原图和原始玩家数据库；线上完整照片墙使用压缩后的 WebP 副本，原始玩家数据库未公开。
 
@@ -69,39 +67,37 @@ Free Archive · Not for Sale
 
 ## OverField Player Archive
 
-**OverField-Archive** is an unofficial backup of OverField player outfits and Photo Wall images, so players can find their own outfits and photos after the game shuts down.
+**OverField-Archive** is an unofficial final archive of player outfits and Photo Wall images following the OverField server shutdown. The archive is closed to new submissions, and no further data updates are planned.
 
 ### What's in the archive
 
 - **Player outfits:** Historical looks from the Photo Wall and in-game rooms, including equipped hairstyles, clothing, accessories, and whatever dye data was captured.
-- **Photo Wall:** A full pass of historical originals has been backed up, and compressed copies of 62,436 photos have been uploaded.
+- **Photo Wall:** WebP copies of 62,516 archived photos are available.
 
-Search by nickname to browse a player's archived outfits from the Photo Wall and in-game rooms, one outfit at a time. Full archive lookup by account, export, and one-click restoration are still planned.
+Search by nickname to browse a player's archived outfits from the Photo Wall and in-game rooms, one outfit at a time.
 
 ### Archive snapshot
 
-The local archive snapshot below is from **November 30, 2026**.
+The final snapshot is dated **December 5, 2026**. The first two rows count source records. The public collection deduplicates outfits by clothing and dye data.
 
 | Collection | Unique players | Outfit records | Original photos |
 | --- | ---: | ---: | ---: |
-| Photo Wall outfits | 22,132 | 43,179 | |
-| In-game room outfits | 21,283 | 103,185 | |
-| Combined player archive | **39,993** | **144,891** | |
-| Photo Wall image backup | | | **62,436** |
+| Photo Wall outfits | 22,195 | 43,325 | |
+| In-game room outfits | 23,594 | 117,119 | |
+| Published player outfits | **42,122** | **158,471** | |
+| Photo Wall image backup | | | **62,516** |
 
 Players are deduplicated by player ID, and photos by photo ID. One player can show up in both sources and have multiple outfits.
 
-### Public releases
+### Public archive
 
 | Stage | Contents | Status |
 | --- | --- | --- |
-| Complete Photo Wall | WebP copies of **62,436 photos** | Uploaded; [open the Photo Wall](https://ananbox.com/gallery/) |
+| Complete Photo Wall | WebP copies of **62,516 photos** | Uploaded; [open the Photo Wall](https://ananbox.com/gallery/) |
 | Early gallery | 487 watermarked photos and available outfit details | [Open the original gallery](https://anan668.github.io/OverField-Archive/#gallery) |
-| Linked outfit records | Outfit records associated with 52,068 photos | Available on the complete Photo Wall |
-| Player outfits | **41,578 players and 154,806 outfits**, with the source shown for each outfit | [Find outfits by nickname](https://ananbox.com/gallery/outfits/) |
-| Archive tools | Full archive lookup by account, export, and restoration on compatible servers | Planned |
+| Player outfits | **42,122 players and 158,471 outfits**, with the source shown for each outfit | [Find outfits by nickname](https://ananbox.com/gallery/#outfits) |
 
-The complete Photo Wall includes linked titles for 36,452 photos and expandable outfit records for 52,068 photos. Some outfits come from player archives and may not represent what was worn when the photo was taken. Photos without a reliable match show no linked record.
+The Photo Wall displays authors, titles, and outfit records when they can be reliably matched to a photo ID. Photos with missing details can still be found by ID. Archived outfits may differ from what was worn when the photo was taken.
 
 The complete original JPG images and raw player database remain local. The complete online Photo Wall uses compressed WebP copies; the raw player database is not public.
 
@@ -128,39 +124,37 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 
 ## 『OverField』プレイヤーアーカイブ
 
-**OverField-Archive** は、『OverField』の非公式アーカイブです。サービス終了後もプレイヤーが自分のコーディネートや写真を見つけられるよう、コーディネートの記録と写真ウォールの画像を保存しています。
+**OverField-Archive** は、『OverField』のサービス終了後に写真とコーデを振り返るための非公式の最終アーカイブです。新規投稿の収集は終了し、データの追加更新は予定していません。
 
 ### 保存している資料
 
 - **プレイヤーのコーディネート**：写真ウォールとゲームルームで記録した外見です。当時身に着けていた髪型、衣装、アクセサリー、取得できた染色情報を含みます。
-- **写真ウォール**：過去の投稿画像の原画像バックアップを一通り完了し、62,436 枚の圧縮画像をアップロードしました。
+- **写真ウォール**：保存した写真 62,516 枚の WebP 画像を公開しています。
 
-ニックネームで検索し、同じプレイヤーの写真ウォールとゲームルームのコーデを一着ずつ確認できます。アカウント単位での全記録の検索、データ書き出し、ワンクリック復元は今後の予定です。
+ニックネームで検索し、同じプレイヤーの写真ウォールとゲームルームのコーデを一着ずつ確認できます。
 
 ### 保存件数
 
-**2026 年 11 月 30 日時点**のデータです。収集を続けているため、件数は今後も増えます。
+**2026 年 12 月 5 日**の最終集計です。表の最初の 2 行は元資料の件数です。公開コーデは衣装と染色情報を基に重複を除いています。
 
 | アーカイブ | プレイヤー数（重複除外） | コーディネート記録 | 写真の原画像 |
 | --- | ---: | ---: | ---: |
-| 写真ウォールのコーディネート | 22,132 | 43,179 | |
-| ゲームルームのコーディネート | 21,283 | 103,185 | |
-| 統合プレイヤーアーカイブ | **39,993** | **144,891** | |
-| 写真ウォールの原画像バックアップ | | | **62,436** |
+| 写真ウォールのコーディネート | 22,195 | 43,325 | |
+| ゲームルームのコーディネート | 23,594 | 117,119 | |
+| 公開プレイヤーコーデ | **42,122** | **158,471** | |
+| 写真ウォールの原画像バックアップ | | | **62,516** |
 
 プレイヤー数はプレイヤー ID、写真は写真 ID ごとに重複を除いて集計しています。同じプレイヤーが両方のデータに含まれたり、複数のコーデを持っていたりする場合があります。
 
-### 公開予定
+### 公開アーカイブ
 
 | 段階 | 内容 | 状況 |
 | --- | --- | --- |
-| 写真ウォール全体 | **62,436 枚**の WebP 圧縮画像 | アップロード完了、[写真ウォールを開く](https://ananbox.com/gallery/) |
+| 写真ウォール全体 | **62,516 枚**の WebP 圧縮画像 | アップロード完了、[写真ウォールを開く](https://ananbox.com/gallery/) |
 | 初期ギャラリー | 初期の写真 487 枚（透かし入り）と収録済みのコーデ情報 | [元のギャラリーを開く](https://anan668.github.io/OverField-Archive/#gallery) |
-| 写真に関連するコーデ | 52,068 枚に関連するコーデ記録 | 写真ウォール全体で閲覧可能 |
-| プレイヤーのコーデ | **41,578 人、154,806 件**のコーデ。各コーデに記録元を表示 | [ニックネームでコーデを検索](https://ananbox.com/gallery/outfits/) |
-| アーカイブ用ツール | アカウント単位での全記録の検索、書き出し、対応する個人サーバーでの復元 | 構想段階 |
+| プレイヤーのコーデ | **42,122 人、158,471 件**のコーデ。各コーデに記録元を表示 | [ニックネームでコーデを検索](https://ananbox.com/gallery/#outfits) |
 
-写真ウォール全体では、36,452 枚に関連タイトルがあり、52,068 枚で関連するコーデ記録を開いて確認できます。一部はプレイヤーの保存記録で、撮影時のコーデとは限りません。確実な対応情報がない写真には記録がないことを表示します。
+写真 ID と確実に対応する投稿者名、タイトル、コーデを表示します。資料が不足している写真も ID で検索できます。保存されたコーデは撮影時のものと異なる場合があります。
 
 JPG 原画像と元のプレイヤーデータベースは手元に保管しています。公開中の写真ウォール全体は圧縮した WebP 画像を使用し、元データベースは非公開です。
 
