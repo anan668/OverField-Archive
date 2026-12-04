@@ -4,6 +4,8 @@
 
 **[玩家装扮 · Player Outfits · プレイヤーのコーデ](https://ananbox.com/gallery/#outfits)** · [永久网站](https://ananbox.com/)
 
+由于 GitHub 仓库有容量限制，完整照片墙和玩家装扮档案在个人网站 ananbox.com 展示。
+
 [简体中文](#zh-cn) · [English](#en-us) · [日本語](#ja-jp)
 
 <a name="zh-cn"></a>
@@ -69,6 +71,8 @@ Free Archive · Not for Sale
 
 **OverField-Archive** is an unofficial final archive of player outfits and Photo Wall images following the OverField server shutdown. The archive is closed to new submissions, and no further data updates are planned.
 
+Due to GitHub repository storage limits, the full Photo Wall and outfit archive are available on the maintainer’s personal website, ananbox.com.
+
 ### What's in the archive
 
 - **Player outfits:** Historical looks from the Photo Wall and in-game rooms, including equipped hairstyles, clothing, accessories, and whatever dye data was captured.
@@ -125,6 +129,8 @@ Legal references: [U.S. Copyright Office — Fair Use](https://www.copyright.gov
 ## 『OverField』プレイヤーアーカイブ
 
 **OverField-Archive** は、『OverField』のサービス終了後に写真とコーデを振り返るための非公式の最終アーカイブです。新規投稿の収集は終了し、データの追加更新は予定していません。
+
+GitHub リポジトリの容量制限があるため、写真ウォール全体とプレイヤーのコーデ記録は、管理者の個人サイト ananbox.com で公開しています。
 
 ### 保存している資料
 
